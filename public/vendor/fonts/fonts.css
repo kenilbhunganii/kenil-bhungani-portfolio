@@ -1,0 +1,141 @@
+/* funnel-display-latin-400-normal */
+@font-face {
+  font-family: 'Funnel Display';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(/vendor/fonts/funnel-display-latin-400-normal.woff2) format('woff2');
+}/* funnel-display-latin-ext-400-normal */
+@font-face {
+  font-family: 'Funnel Display';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(/vendor/fonts/funnel-display-latin-ext-400-normal.woff2) format('woff2');
+}/* funnel-display-latin-500-normal */
+@font-face {
+  font-family: 'Funnel Display';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 500;
+  src: url(/vendor/fonts/funnel-display-latin-500-normal.woff2) format('woff2');
+}/* funnel-display-latin-ext-500-normal */
+@font-face {
+  font-family: 'Funnel Display';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 500;
+  src: url(/vendor/fonts/funnel-display-latin-ext-500-normal.woff2) format('woff2');
+}/* funnel-display-latin-600-normal */
+@font-face {
+  font-family: 'Funnel Display';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 600;
+  src: url(/vendor/fonts/funnel-display-latin-600-normal.woff2) format('woff2');
+}/* funnel-display-latin-ext-600-normal */
+@font-face {
+  font-family: 'Funnel Display';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 600;
+  src: url(/vendor/fonts/funnel-display-latin-ext-600-normal.woff2) format('woff2');
+}/* funnel-sans-latin-400-normal */
+@font-face {
+  font-family: 'Funnel Sans';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(/vendor/fonts/funnel-sans-latin-400-normal.woff2) format('woff2');
+}/* funnel-sans-latin-ext-400-normal */
+@font-face {
+  font-family: 'Funnel Sans';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(/vendor/fonts/funnel-sans-latin-ext-400-normal.woff2) format('woff2');
+}/* funnel-sans-latin-500-normal */
+@font-face {
+  font-family: 'Funnel Sans';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 500;
+  src: url(/vendor/fonts/funnel-sans-latin-500-normal.woff2) format('woff2');
+}/* funnel-sans-latin-ext-500-normal */
+@font-face {
+  font-family: 'Funnel Sans';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 500;
+  src: url(/vendor/fonts/funnel-sans-latin-ext-500-normal.woff2) format('woff2');
+}/* funnel-sans-latin-600-normal */
+@font-face {
+  font-family: 'Funnel Sans';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 600;
+  src: url(/vendor/fonts/funnel-sans-latin-600-normal.woff2) format('woff2');
+}/* funnel-sans-latin-ext-600-normal */
+@font-face {
+  font-family: 'Funnel Sans';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 600;
+  src: url(/vendor/fonts/funnel-sans-latin-ext-600-normal.woff2) format('woff2');
+}/* funnel-sans-latin-700-normal */
+@font-face {
+  font-family: 'Funnel Sans';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+  src: url(/vendor/fonts/funnel-sans-latin-700-normal.woff2) format('woff2');
+}/* funnel-sans-latin-ext-700-normal */
+@font-face {
+  font-family: 'Funnel Sans';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+  src: url(/vendor/fonts/funnel-sans-latin-ext-700-normal.woff2) format('woff2');
+}/* noto-sans-gujarati-gujarati-400-normal */
+@font-face {
+  font-family: 'Noto Sans Gujarati';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(/vendor/fonts/noto-sans-gujarati-gujarati-400-normal.woff2) format('woff2');
+}/* noto-sans-devanagari-devanagari-400-normal */
+@font-face {
+  font-family: 'Noto Sans Devanagari';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(/vendor/fonts/noto-sans-devanagari-devanagari-400-normal.woff2) format('woff2');
+}/* noto-sans-gujarati-gujarati-500-normal */
+@font-face {
+  font-family: 'Noto Sans Gujarati';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 500;
+  src: url(/vendor/fonts/noto-sans-gujarati-gujarati-500-normal.woff2) format('woff2');
+}/* noto-sans-devanagari-devanagari-500-normal */
+@font-face {
+  font-family: 'Noto Sans Devanagari';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 500;
+  src: url(/vendor/fonts/noto-sans-devanagari-devanagari-500-normal.woff2) format('woff2');
+}/* noto-sans-gujarati-gujarati-600-normal */
+@font-face {
+  font-family: 'Noto Sans Gujarati';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 600;
+  src: url(/vendor/fonts/noto-sans-gujarati-gujarati-600-normal.woff2) format('woff2');
+}/* noto-sans-devanagari-devanagari-600-normal */
+@font-face {
+  font-family: 'Noto Sans Devanagari';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 600;
+  src: url(/vendor/fonts/noto-sans-devanagari-devanagari-600-normal.woff2) format('woff2');
+}

@@ -1,0 +1,50 @@
+{
+  "name": "kenil-bhungani-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=20.9"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src tests scripts",
+    "test": "vitest run tests/unit",
+    "test:integration": "vitest run tests/integration --no-file-parallelism",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "tsx scripts/migrate.ts",
+    "db:seed": "tsx scripts/seed.ts"
+  },
+  "dependencies": {
+    "@node-rs/argon2": "2.2.2",
+    "dotenv": "16.6.1",
+    "drizzle-orm": "0.45.4",
+    "mysql2": "3.27.0",
+    "next": "15.5.31",
+    "nodemailer": "10.6.7",
+    "qrcode": "1.5.4",
+    "react": "19.1.10",
+    "react-dom": "19.1.10",
+    "sharp": "0.35.6",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "3.3.7",
+    "@types/node": "22.20.8",
+    "@types/nodemailer": "7.0.12",
+    "@types/qrcode": "1.5.6",
+    "@types/react": "19.1.17",
+    "@types/react-dom": "19.1.11",
+    "drizzle-kit": "0.31.11",
+    "eslint": "9.39.5",
+    "eslint-config-next": "15.5.31",
+    "tsx": "4.23.16",
+    "typescript": "5.8.3",
+    "vitest": "3.2.7"
+  },
+  "overrides": {
+    "postcss": "8.5.23"
+  }
+}

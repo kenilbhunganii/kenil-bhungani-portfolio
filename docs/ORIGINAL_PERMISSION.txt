@@ -1,0 +1,14 @@
+Copyright (c) 2026 Chanjun Kwon (권찬준). All rights reserved.
+
+This notice serves as official written permission from Chanjun Kwon granting Kenil Bhungani (me@kenilbhungani.com) the right to copy, modify, adapt, redistribute, host, and reuse the code, design, 3D scene and models, photographs, typeface subsets, and text from Chanjun Kwon's personal portfolio repository (https://kwoncj1025-cmd.github.io/), in whole or in part, for his own IT project.
+
+All rights granted under this permission are specific to Kenil Bhungani and do not transfer public licensing rights to third parties.
+
+Third-party components within the repository remain subject to their respective original licenses: GSAP (Webflow), Three.js (MIT), and SUIT typeface (SIL OFL, see fonts/LICENSE).
+
+Authorized by:
+Chanjun Kwon (권찬준)
+
+Granted to:
+Kenil Bhungani
+Contact: me@kenilbhungani.com

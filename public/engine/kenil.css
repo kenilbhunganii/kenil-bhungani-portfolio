@@ -1,0 +1,15 @@
+.kb-nav{position:fixed;z-index:60;top:max(12px,env(safe-area-inset-top));left:50%;transform:translateX(50%);display:flex;align-items:center;gap:4px;padding:5px 6px;border-radius:999px;background:rgba(255,255,255,.78);border:1px solid rgba(0,0,0,.07);box-shadow:0 6px 24px rgba(0,0,0,.06);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);font:500 12px/1 "Funnel Sans","Noto Sans Gujarati","Noto Sans Devanagari",sans-serif}
+.kb-nav{left:auto;right:18px;transform:none;top:auto;bottom:16px}
+.kb-nav a{color:#3f3f46;text-decoration:none;padding:7px 10px;border-radius:999px}
+.kb-nav a:hover{background:rgba(0,0,0,.05)}
+.kb-nav a:focus-visible{outline:2px solid #111;outline-offset:1px}
+.kb-langs{display:flex;gap:2px;border-left:1px solid rgba(0,0,0,.09);padding-left:4px}
+.kb-langs a[aria-current]{background:#111;color:#fff}
+.kb-nav.kb-hide{opacity:0;visibility:hidden}
+.kb-nav{transition:opacity .25s,visibility .25s}
+@media (max-width:820px){.kb-nav{left:50%;right:auto;transform:translateX(-50%);bottom:auto;top:max(8px,env(safe-area-inset-top));white-space:nowrap}.kb-nav a{padding:8px 7px}}
+body.ms-open .kb-nav{display:none}
+html[lang=gu] h1,html[lang=hi] h1{letter-spacing:0!important;line-height:1.35!important}
+.hero .intro .ko{display:block}
+body:has(#mSheet:not([hidden])) .kb-nav{display:none}
+@media (max-width:820px){.hero .eyebrow{visibility:hidden}}

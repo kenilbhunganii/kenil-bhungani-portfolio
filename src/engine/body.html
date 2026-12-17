@@ -1,0 +1,119 @@
+<div id="stage-root"><div class="stage-camera">
+<div class="wall">
+<div class="stage-layer" data-scene="hero">
+<div class="hero" id="hero">
+    <canvas id="strap"></canvas>
+  <div class="badge" id="badge">
+    <div class="hang" id="hang">
+      <img class="ring" src="/engine/lanyard/ring2.webp" alt="" width="60" height="36" draggable="false">
+      <div class="card3d">
+        <div class="card" id="card">
+          <img class="swivel" src="/engine/lanyard/swivel2.webp" alt="" width="60" height="67" draggable="false">
+          <section class="face front" aria-label="{{name}}">
+            <span class="slot"><i></i></span>
+            <div class="row"><span>{{role}}</span><span>#01</span></div>
+            <div class="photo"><img src="{{avatar}}" alt="{{name}}" fetchpriority="high" draggable="false"></div>
+            <p class="name">{{name}}</p>
+            <p class="role">{{role}}</p>
+            <div class="foot"><span>{{viewContact}}</span>
+              <button class="go" id="toBack" aria-label="{{viewContact}}"><svg viewBox="0 0 12 12" fill="none"><path d="M3 9L9 3M9 3H4.2M9 3V7.8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            </div>
+          </section>
+          <section class="face back" aria-label="{{contact}}">
+            <span class="slot"><i></i></span>
+            <div class="row"><span>{{contact}}</span><span>#01</span></div>
+            <p class="ko">{{name}}</p>
+            <p class="en">{{role}}</p>
+            <div class="contact">{{{contactRows}}}</div>
+<div class="issue">
+              {{{qr}}}<div class="iss"><span class="scan">{{scan}}</span><span class="note">{{cardNote}}</span></div>
+              <div class="bt"><span class="k">{{issued}}</span><button class="go" id="toFront" aria-label="{{name}}"><svg viewBox="0 0 12 12" fill="none"><path d="M9 3L3 9M3 9H7.8M3 9V4.2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </div>
+  </div>
+<main class="page">
+  <section class="copy">
+    <p class="eyebrow"><i></i>{{name}} · {{role}}</p>
+    <h1>{{headline1}}<span>{{headline2}}</span></h1>
+    <p class="intro"><span class="ko">{{intro}}</span></p>
+    <p class="meta"><i></i>{{status}}<a class="meta-go" href="{{github}}" target="_blank" rel="noopener">GitHub ↗</a></p>
+    <div class="gate-note"><p class="gn-ko">{{gateNote}}</p><div class="gn-act"><a class="gn-btn gn-pri" href="/{{locale}}/contact">{{contact}}</a><button class="gn-btn" id="mOpen" type="button" aria-controls="mSheet" aria-expanded="false">{{viewWork}}<svg viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2.5 4.5L6 8l3.5-3.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div></div>
+    <p class="eyebrow-r" aria-hidden="true">{{place}}</p>
+    <dl class="hmeta">
+      <div><dt>{{labelRole}}</dt><dd>{{role}}</dd></div>
+      <div><dt>{{labelNow}}</dt><dd>{{now}}</dd></div>
+      <div><dt>{{labelFocus}}</dt><dd>{{workValue}}</dd></div>
+      <div><dt>{{labelBased}}</dt><dd>{{based}}</dd></div>
+      <div><dt>{{labelStatus}}</dt><dd><i></i>{{status}}</dd></div>
+    </dl>
+    <p class="mark" aria-hidden="true">Kenil Bhungani</p>
+  </section>
+  <section class="stage" id="stage" aria-label="{{name}}"></section>
+</main>
+</div>
+</div>
+</div>
+<div class="desk">
+<div class="pool" aria-hidden="true"></div>
+<div class="stage-layer" data-scene="table">
+<section class="work" id="work" aria-label="{{selectedWork}}">
+  <div class="table">
+    <div class="tbar">
+      <span class="ey"><i></i>{{selectedWork}}</span>
+      <span class="r"><span class="cg" role="group" aria-label="Card controls"><button class="cg-b cg-pri" id="flipAll" type="button" aria-pressed="false" aria-label="Flip all"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="8" width="10" height="13" rx="2"/><path d="M10.5 8V6a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-5"/><path d="M5 5.5A4.5 4.5 0 0 1 9.5 3M9.5 3 8 1.6M9.5 3 8 4.4"/></svg><span class="cg-t">Show details</span></button><span class="cg-div" aria-hidden="true"></span><button class="cg-b" id="shuffle" type="button" aria-label="Shuffle"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h3.5c4.5 0 4.5 10 9 10H20M17 14l3 3-3 3M4 17h3.5c1.6 0 2.6-1.3 3.4-3M13.1 10c.8-1.7 1.8-3 3.4-3H20M17 4l3 3-3 3"/></svg><span class="cg-t">Shuffle</span></button><button class="cg-b" id="sort" type="button" aria-pressed="false" aria-label="Sort"><svg class="i-grid" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="1.2"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.2"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.2"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.2"/></svg><svg class="i-scatter" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="7" height="7" rx="1.2" transform="rotate(-14 7 8.5)"/><rect x="13" y="3.5" width="7" height="7" rx="1.2" transform="rotate(10 16.5 7)"/><rect x="8" y="13" width="7" height="7" rx="1.2" transform="rotate(6 11.5 16.5)"/></svg><span class="cg-t">Sort</span></button></span></span>
+    </div>
+    <div class="tfoot">
+      <p class="tmeta"><span>{{count}} {{projectsWord}}</span><a href="/{{locale}}/projects">{{navProjects}} ↗</a></p>
+      <p class="tmark" aria-hidden="true">{{selectedWork}}</p>
+    </div>
+    <div class="pile" id="pile"></div>
+  </div>
+</section>
+</div>
+<section class="web-list" aria-label="{{selectedWork}}">
+  <p class="wl-ey"><span><i></i>{{navProjects}}</span></p>
+  <ul>{{{webList}}}</ul>
+<footer class="foot-note"><span>© 2026 {{name}} · {{role}}</span><span><a href="{{github}}" target="_blank" rel="noopener">GitHub ↗</a></span></footer>
+</section>
+<div class="mb" aria-label="MacBook" style="visibility:hidden">
+  <div class="mb-base" aria-hidden="true"></div>
+  <div class="mb-lid">
+    <div class="mb-back" aria-hidden="true"></div>
+    <div class="mb-face">
+      <div class="mb-screen"><div class="mb-strip"></div><button class="mb-hit" type="button" aria-label="{{clickUse}}"></button></div>
+      <p class="mb-chin" aria-hidden="true"></p>
+    </div>
+  </div>
+</div>
+</div>
+</div></div>
+
+<aside class="web-info" aria-live="polite" style="visibility:hidden">
+  <p class="wi-ey"><span><i></i>{{selectedWork}}</span></p>
+  <h2 class="wi-name"></h2>
+  <dl class="wi-dl"><dt></dt><dd class="wi-ko"></dd><dd class="wi-line"></dd></dl>
+  <dl class="wi-dl"><dt>{{labelRole}}</dt><dd class="wi-role"></dd><dd class="wi-year"></dd><dd><a class="wi-go" href="#" target="_blank" rel="noopener">{{openSite}}</a></dd></dl>
+</aside>
+<button class="peek" id="peek" type="button" aria-label="{{next}}"><span class="peek-t" aria-hidden="true"><svg viewBox="0 0 20 10"><path d="M2 1.5l8 7 8-7"/></svg><svg viewBox="0 0 20 10"><path d="M2 1.5l8 7 8-7"/></svg><svg viewBox="0 0 20 10"><path d="M2 1.5l8 7 8-7"/></svg></span></button>
+<button class="totop" id="toTop" type="button" aria-label="{{navHome}}"><svg viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M7 11.5V2.5M7 2.5L3 6.5M7 2.5l4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+
+
+<section class="m-sheet" id="mSheet" aria-label="{{selectedWork}}" data-stage-ignore hidden>
+  <header class="ms-top"><span class="ms-ey"><i></i>{{selectedWork}}</span><button class="ms-x" id="mClose" type="button" aria-label="{{closeUse}}"><svg viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M3 3l8 8M11 3l-8 8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button></header>
+  <h2 class="ms-h">{{selectedWork}}</h2>
+  <p class="ms-meta"><span>{{count}} {{projectsWord}}</span><span>{{swipe}}</span></p>
+  <ul class="ms-list">{{{mobileList}}}</ul>
+  <div class="ms-svc"><p class="ms-ey"><i></i>{{whatIDo}}</p><ul><li>{{do1}}</li><li>{{do2}}</li><li>{{do3}}</li></ul></div>
+  <div class="ms-ct"><p class="ms-ey"><i></i>{{contact}}</p><p class="ms-big">{{endLead1}} {{endLead2}}</p>
+    <a class="ms-btn ms-pri" href="/{{locale}}/contact">{{contact}}</a>
+    <a class="ms-btn" href="mailto:{{email_addr}}">{{sendMail}}</a>
+    <a class="ms-btn" href="{{github}}" target="_blank" rel="noopener">GitHub ↗</a>
+  </div>
+  <p class="ms-foot">{{fullSite}}</p>
+</section>
+
+
+<nav class="kb-nav" data-stage-ignore aria-label="{{language}}"><a href="/{{locale}}/projects">{{navProjects}}</a><a href="/{{locale}}/contact">{{contact}}</a><span class="kb-langs">{{{langs}}}</span></nav>
